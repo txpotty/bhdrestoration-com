@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bhdrestoration.com/sitemap.xml
